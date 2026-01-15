@@ -1,0 +1,5 @@
+ruff
+argon2-cffi
+# PyQt6
+
+cryptography
